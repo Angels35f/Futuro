@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/puerta.gd" id="1_puerta"]
+[ext_resource type="Texture2D" path="res://assets/placeholder/puerta.svg" id="2_img_puerta"]
+
+[sub_resource type="RectangleShape2D" id="forma_puerta"]
+size = Vector2(160, 300)
+
+[node name="CuartoSegundo" type="Node2D"]
+
+[node name="Fondo" type="ColorRect" parent="."]
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+color = Color(0.27, 0.4, 0.3, 1)
+
+[node name="Nombre" type="Label" parent="."]
+offset_left = 24.0
+offset_top = 88.0
+offset_right = 424.0
+offset_bottom = 120.0
+theme_override_font_sizes/font_size = 20
+text = "Segundo cuarto"
+
+[node name="PuertaVolver" type="Area2D" parent="."]
+position = Vector2(270, 370)
+script = ExtResource("1_puerta")
+cuarto_destino = "res://scenes/cuartos/cuarto_inicial.tscn"
+mensaje_al_cruzar = "Volviste al cuarto inicial."
+
+[node name="Imagen" type="Sprite2D" parent="PuertaVolver"]
+texture = ExtResource("2_img_puerta")
+
+[node name="Zona" type="CollisionShape2D" parent="PuertaVolver"]
+shape = SubResource("forma_puerta")

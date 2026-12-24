@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/interfaz.gd" id="1_interfaz"]
+
+[node name="Interfaz" type="CanvasLayer"]
+script = ExtResource("1_interfaz")
+
+[node name="PanelMensaje" type="PanelContainer" parent="."]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 1136.0
+offset_bottom = 72.0
+mouse_filter = 2
+
+[node name="Mensaje" type="Label" parent="PanelMensaje"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BarraInventario" type="PanelContainer" parent="."]
+offset_left = 16.0
+offset_top = 568.0
+offset_right = 1136.0
+offset_bottom = 632.0
+
+[node name="Fila" type="HBoxContainer" parent="BarraInventario"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Titulo" type="Label" parent="BarraInventario/Fila"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "  Inventario:"
+
+[node name="Objetos" type="HBoxContainer" parent="BarraInventario/Fila"]
+layout_mode = 2
+theme_override_constants/separation = 16

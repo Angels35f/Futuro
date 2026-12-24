@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/juego.gd" id="1_juego"]
+[ext_resource type="PackedScene" path="res://scenes/interfaz.tscn" id="2_interfaz"]
+
+[node name="Juego" type="Node"]
+script = ExtResource("1_juego")
+
+[node name="CuartoActual" type="Node" parent="."]
+
+[node name="Interfaz" parent="." instance=ExtResource("2_interfaz")]
