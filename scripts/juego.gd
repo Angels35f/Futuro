@@ -9,7 +9,7 @@ extends Node
 
 func _ready() -> void:
 	_cargar_cuarto(cuarto_inicial)
-	_interfaz.mostrar_mensaje("Hacé clic en las cosas del cuarto.")
+	_interfaz.mostrar_mensaje(Contenido.texto("inicio"))
 
 
 func _cargar_cuarto(ruta: String) -> void:

@@ -4,8 +4,8 @@ extends Clickeable
 
 ## Identificador interno. Tiene que ser distinto para cada objeto del juego.
 @export var id_objeto: String = ""
-## Nombre que ve la jugadora.
-@export var nombre: String = ""
+## Clave del nombre en textos.json.
+@export var clave_nombre: String = ""
 
 
 func _ready() -> void:
@@ -17,8 +17,9 @@ func _ready() -> void:
 func al_hacer_clic() -> void:
 	input_pickable = false
 	EstadoJuego.activar_flag(_flag_recogido())
+	var nombre := Contenido.texto(clave_nombre)
 	EstadoJuego.agregar_objeto(id_objeto, nombre)
-	mensaje_pedido.emit("Recogiste: %s." % nombre)
+	mensaje_pedido.emit(Contenido.texto("recogiste").replace("{objeto}", nombre))
 	queue_free()
 
 

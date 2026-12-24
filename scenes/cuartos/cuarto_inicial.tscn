@@ -31,7 +31,7 @@ text = "Cuarto inicial"
 position = Vector2(340, 460)
 script = ExtResource("1_objeto")
 id_objeto = "llave"
-nombre = "Llave"
+clave_nombre = "objeto.llave"
 
 [node name="Imagen" type="Sprite2D" parent="Llave"]
 texture = ExtResource("3_llave")
@@ -43,7 +43,7 @@ shape = SubResource("forma_llave")
 position = Vector2(880, 370)
 script = ExtResource("2_puerta")
 cuarto_destino = "res://scenes/cuartos/cuarto_segundo.tscn"
-mensaje_al_cruzar = "Cruzaste la puerta y llegaste al segundo cuarto."
+clave_mensaje = "puerta.a_segundo"
 
 [node name="Imagen" type="Sprite2D" parent="Puerta"]
 texture = ExtResource("4_img_puerta")

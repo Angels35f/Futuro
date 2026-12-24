@@ -17,6 +17,7 @@ config/features=PackedStringArray("4.8", "GL Compatibility")
 [autoload]
 
 EstadoJuego="*res://scripts/estado_juego.gd"
+Contenido="*res://scripts/contenido.gd"
 
 [display]
 

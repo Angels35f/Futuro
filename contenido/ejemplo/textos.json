@@ -1,0 +1,7 @@
+{
+	"inicio": "Hacé clic en las cosas del cuarto.",
+	"recogiste": "Recogiste: {objeto}.",
+	"objeto.llave": "Llave",
+	"puerta.a_segundo": "Cruzaste la puerta y llegaste al segundo cuarto.",
+	"puerta.a_inicial": "Volviste al cuarto inicial."
+}

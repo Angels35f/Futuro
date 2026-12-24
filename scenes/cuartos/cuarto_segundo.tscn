@@ -26,7 +26,7 @@ text = "Segundo cuarto"
 position = Vector2(270, 370)
 script = ExtResource("1_puerta")
 cuarto_destino = "res://scenes/cuartos/cuarto_inicial.tscn"
-mensaje_al_cruzar = "Volviste al cuarto inicial."
+clave_mensaje = "puerta.a_inicial"
 
 [node name="Imagen" type="Sprite2D" parent="PuertaVolver"]
 texture = ExtResource("2_img_puerta")

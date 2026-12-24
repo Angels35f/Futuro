@@ -1,1 +1,10 @@
 .godot/
+
+# Contenido personal: textos, fotos y audio reales. NUNCA va a git.
+contenido/privado/
+
+# Juego exportado: lleva adentro el contenido personal.
+build/
+*.pck
+*.exe
+*.zip
